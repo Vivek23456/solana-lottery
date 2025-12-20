@@ -173,7 +173,6 @@ Email: vivekatkari910@gmail.com
 LinkedIn: Vivek Atkari
 GitHub: Vivek23456
 
-Made with ❤️ on Solana
 
  
  
